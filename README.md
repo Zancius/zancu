@@ -1,6 +1,8 @@
-# Zancu
-
-**Zancu** is an Android gaming performance, thermal management, and system tuning utility built by **Zancius**—designed to help keep games smooth and temperatures under control **without requiring root**.
+<div align="center">
+  <img src="zancu-logo.png" width="110" alt="Zancu Logo" />
+  <h1>Zancu</h1>
+  <p>An Android gaming performance, thermal management, and system tuning utility built by <strong>Zancius</strong>—designed to keep games smooth and temperatures under control <strong>without requiring root</strong>.</p>
+</div>
 
 ---
 
@@ -19,7 +21,7 @@
 ---
 
 ## Download & Updates
-- Download the latest APK from the [**Latest Release**](https://github.com/DrizarMC/zancu/releases/latest) page (or browse all versions under [**Releases**](https://github.com/DrizarMC/zancu/releases)).
+- Download the latest APK from the [**Latest Release**](https://github.com/Zancius/zancu/releases/latest) page (or browse all versions under [**Releases**](https://github.com/Zancius/zancu/releases)).
 - Zancu also includes a built-in update checker so existing users can update directly from inside the app whenever a new version drops.
 
 ---
