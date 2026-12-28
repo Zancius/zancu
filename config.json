@@ -1,0 +1,16 @@
+{
+  "update": {
+    "versionCode": 9,
+    "versionName": "1.0.3",
+    "title": "New Update v1.0.3",
+    "notes": "• Initial release",
+    "apkUrl": ""
+  },
+  "announcement": {
+    "id": "2026-12-28-welcome",
+    "active": true,
+    "date": "Dec 28, 2026",
+    "title": "Welcome to Zancu!",
+    "message": "Thanks for using Zancu. Check this space anytime for new updates, tuning tips, and notices from Zancius!"
+  }
+}
