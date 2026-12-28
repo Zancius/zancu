@@ -1,20 +1,34 @@
 # Zancu
 
-**Zancu** is an Android gaming performance, thermal cooldown, and system tuning utility built by **Zancius**.
-
-## Features
-- **Core Dashboard:** Live refresh rate, CPU load, battery temperature, ping, and network speed telemetry.
-- **Speedz Up & Cool Down:** One-tap system tuning, background cleanup, and reversible Deep Cooldown mode.
-- **Per-Game Profiles & Loadouts:** Custom resolution downscaling (`cmd game`), target FPS, Game Mode, DNS Route Race, and shareable Tune Codes.
-- **Limit Background & Time Capsule:** Gentle reversible background limiting during gameplay with automatic restore on game exit.
-- **Post-Match Reports:** Thermal slope, battery drain rate, and side-by-side match comparisons.
-
-## Requirements
-- Android 7.0+ (API 24+)
-- **Shizuku** *or* built-in **Wireless Debugging / USB `adb tcpip 5555`** (Android 11+ supported for zero-PC pairing)
-
-## Downloads
-Download the latest APK from the [**Releases**](https://github.com/DrizarMC/zancu/releases) page (or inside Zancu's built-in updater).
+**Zancu** is an Android gaming performance, thermal management, and system tuning utility built by **Zancius**—designed to help keep games smooth and temperatures under control **without requiring root**.
 
 ---
-*Created by **Zancius** · Package ID: `com.zancius.zancu`*
+
+## What It Does
+- **System & Performance Tuning** — Adjust display behavior, background load, and system responsiveness cleanly.
+- **Thermal Control** — Monitor device heat and quickly apply safe, reversible cooling actions when your phone warms up.
+- **Per-Game Optimization** — Configure custom profiles per game, manage background apps while playing, and restore everything automatically when you exit.
+- **Device & Match Insights** — View hardware capabilities, live telemetry, and session summaries across your matches.
+
+---
+
+## Requirements
+- **Android 7.0+** (API 24 or higher)
+- **No Root Required** — Works using **Shizuku** *or* built-in **Wireless / USB Debugging**
+
+---
+
+## Download & Updates
+- Download the latest APK from the [**Latest Release**](https://github.com/DrizarMC/zancu/releases/latest) page (or browse all versions under [**Releases**](https://github.com/DrizarMC/zancu/releases)).
+- Zancu also includes a built-in update checker so existing users can update directly from inside the app whenever a new version drops.
+
+---
+
+## Privacy & Safety
+- **Runs locally on your device** — Zancu does not collect, track, or sell personal data.
+- **Safe & reversible** — System changes are designed to be cleanly restored back to normal.
+- **Network access** is used only for checking updates/announcements and optional connection/latency checks.
+
+---
+
+*Built by **Zancius** · Package ID: `com.zancius.zancu`*
