@@ -1,16 +1,16 @@
 {
   "update": {
-    "versionCode": 9,
-    "versionName": "1.0.3",
-    "title": "New Update v1.0.3",
-    "notes": "• Initial release",
-    "apkUrl": ""
+    "versionCode": 10,
+    "versionName": "1.0.4",
+    "title": "New Update v1.0.4",
+    "notes": "• Added direct in-app APK updater and Announcements\n• Upgraded Deep Cooldown with stronger, fully reversible cooling\n• Cleaner Core & Games layout with Before You Play moved to Games\n• Expanded About Your Device details and friendlier wording\n• Fixed updater download checks, dialog layout glitches, and thermal UI polish",
+    "apkUrl": "https://github.com/DrizarMC/zancu-updates/releases/download/v1.0.4/app-release.apk"
   },
   "announcement": {
-    "id": "2026-12-28-welcome",
+    "id": "2026-12-28-v104-update",
     "active": true,
     "date": "Dec 28, 2026",
-    "title": "Welcome to Zancu!",
-    "message": "Thanks for using Zancu. Check this space anytime for new updates, tuning tips, and notices from Zancius!"
+    "title": "Zancu v1.0.4 is here!",
+    "message": "Thanks for using Zancu! This update brings in-app updates, stronger reversible Deep Cooldown, a cleaner layout, and expanded device info. Check About → Announcements anytime for future notices from Zancius."
   }
 }
