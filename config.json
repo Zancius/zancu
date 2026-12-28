@@ -1,16 +1,16 @@
 {
   "update": {
-    "versionCode": 10,
-    "versionName": "1.0.4",
-    "title": "New Update v1.0.4",
-    "notes": "• Added direct in-app APK updater and Announcements\n• Upgraded Deep Cooldown with stronger, fully reversible cooling\n• Cleaner Core & Games layout with Before You Play moved to Games\n• Expanded About Your Device details and friendlier wording\n• Fixed updater download checks, dialog layout glitches, and thermal UI polish",
-    "apkUrl": "https://github.com/DrizarMC/zancu-updates/releases/download/v1.0.4/app-release.apk"
+    "versionCode": 11,
+    "versionName": "1.1.0",
+    "title": "ZANCU v1.1.0 · Live Cockpit & Tweaks Tab",
+    "notes": "• New navigation: Core, Tweaks, Games & Reports tabs\n• Global Shizuku/Offline status pill in the top header opens Connect\n• Cleaner Core cockpit with Boost Now, Cool Down & active tweaks reset bar\n• Safer Boost Now: whitelists Shizuku, Zancu, keyboards, system apps & added games, and removes cache trimming\n• Standard tweak names, instant toasts & accurate DNS Route Race results\n• Polished Games, Reports (2x2 grid), Connect & About (tabs, Check for Updates, Copy Specs)",
+    "apkUrl": "https://github.com/Zancius/zancu/releases/download/v1.1.0/app-release.apk"
   },
   "announcement": {
-    "id": "2026-12-28-v104-update",
+    "id": "zancu_v1_1_0_release",
     "active": true,
-    "date": "Dec 28, 2026",
-    "title": "Zancu v1.0.4 is here!",
-    "message": "Thanks for using Zancu! This update brings in-app updates, stronger reversible Deep Cooldown, a cleaner layout, and expanded device info. Check About → Announcements anytime for future notices from Zancius."
+    "date": "2026-12-28",
+    "title": "ZANCU v1.1.0 Released",
+    "message": "Core is now a focused live cockpit, tuning controls live in the new Tweaks tab, and you can open Connect anytime from the status pill in the top header. Boost Now also protects Shizuku and your saved games automatically."
   }
 }
