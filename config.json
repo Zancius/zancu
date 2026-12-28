@@ -1,6 +1,6 @@
 {
   "update": {
-    "versionCode": 12,
+    "versionCode": 11,
     "versionName": "1.1.0",
     "title": "ZANCU v1.1.0 · Tweaks Tab & Safer Boosts",
     "notes": "• New 4-tab layout: Core, Tweaks, Games & Reports\n• Global header Shizuku/Offline pill opens Connect from anywhere\n• Cleaner Core live cockpit with Boost Now, Cool Down & active tweaks reset bar\n• Safer Boost Now: whitelists Shizuku, Zancu, keyboards, system apps & added games, removes cache trimming, and stops flipping user switches\n• Clear standard tweak names, instant toasts & accurate DNS Route Race results\n• Polished Games, Reports (2x2 grid), Connect & About (tabs, Check for Updates, Copy Specs, Discord & GitHub links)",
