@@ -2,15 +2,15 @@
   "update": {
     "versionCode": 11,
     "versionName": "1.1.0",
-    "title": "ZANCU v1.1.0 · Live Cockpit & Tweaks Tab",
-    "notes": "• New navigation: Core, Tweaks, Games & Reports tabs\n• Global Shizuku/Offline status pill in the top header opens Connect\n• Cleaner Core cockpit with Boost Now, Cool Down & active tweaks reset bar\n• Safer Boost Now: whitelists Shizuku, Zancu, keyboards, system apps & added games, and removes cache trimming\n• Standard tweak names, instant toasts & accurate DNS Route Race results\n• Polished Games, Reports (2x2 grid), Connect & About (tabs, Check for Updates, Copy Specs)",
-    "apkUrl": "https://github.com/Zancius/zancu/releases/download/v1.1.0/app-release.apk"
+    "title": "ZANCU v1.1.0 · Tweaks Tab & Safer Boosts",
+    "notes": "• New 4-tab layout: Core, Tweaks, Games & Reports\n• Global header Shizuku/Offline pill opens Connect from anywhere\n• Cleaner Core live cockpit with Boost Now, Cool Down & active tweaks reset bar\n• Safer Boost Now: whitelists Shizuku, Zancu, keyboards, system apps & added games, removes cache trimming, and stops flipping user switches\n• Clear standard tweak names, instant toasts & accurate DNS Route Race results\n• Polished Games, Reports (2x2 grid), Connect & About (tabs, Check for Updates, Copy Specs, Discord & GitHub links)",
+    "apkUrl": "https://github.com/Zancius/zancu/releases/download/v1.1.0/zancu-v1.1.0.apk"
   },
   "announcement": {
-    "id": "zancu_v1_1_0_release",
+    "id": "2026-12-28-v1-1-0",
     "active": true,
-    "date": "2026-12-28",
-    "title": "ZANCU v1.1.0 Released",
-    "message": "Core is now a focused live cockpit, tuning controls live in the new Tweaks tab, and you can open Connect anytime from the status pill in the top header. Boost Now also protects Shizuku and your saved games automatically."
+    "date": "Dec 28, 2026",
+    "title": "Zancu v1.1.0 is Live!",
+    "message": "Core is now a focused live cockpit, all tuning controls live in the new Tweaks tab, and you can open Connect anytime from the top-header status pill. Check About for the new tabs, update checker, specs copy, Discord server, and GitHub repo!"
   }
 }
